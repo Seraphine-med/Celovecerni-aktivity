@@ -30,5 +30,22 @@
 
 </div>
 
+<script>
+  const snowflakesCount = 50;
+  const chars = ['❄', '❅', '❆', '•'];
+
+  for (let i = 0; i < snowflakesCount; i++) {
+    const flake = document.createElement('div');
+    flake.className = 'falling-snow';
+    flake.textContent = chars[Math.floor(Math.random() * chars.length)];
+    flake.style.left = Math.random() * 100 + 'vw';
+    flake.style.fontSize = (Math.random() * 14 + 10) + 'px';
+    flake.style.opacity = Math.random() * 0.7 + 0.3;
+    flake.style.animationDuration = (Math.random() * 6 + 6) + 's';
+    flake.style.animationDelay = (Math.random() * -10) + 's';
+    document.body.appendChild(flake);
+  }
+</script>
+
 </body>
 </html>
